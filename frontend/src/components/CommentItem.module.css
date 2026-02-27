@@ -1,0 +1,49 @@
+.comment {
+  padding: var(--space-md);
+  border-bottom: 1px solid var(--border-color);
+  animation: fadeIn 0.3s ease forwards;
+}
+
+.comment:last-child {
+  border-bottom: none;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-xs);
+}
+
+.username {
+  color: var(--accent-secondary);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.date {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.body {
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.deleteBtn {
+  margin-top: var(--space-xs);
+  background: none;
+  border: none;
+  color: var(--error);
+  font-size: 0.75rem;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  opacity: 0.7;
+  transition: opacity var(--transition-fast);
+}
+
+.deleteBtn:hover {
+  opacity: 1;
+}

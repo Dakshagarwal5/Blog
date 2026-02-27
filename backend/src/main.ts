@@ -47,10 +47,10 @@ async function bootstrap(): Promise<void> {
   app.setGlobalPrefix('api');
 
   const port = process.env.PORT || 4000;
-  await app.listen(port);
+  await app.listen(port, '0.0.0.0');
 
   const logger = new Logger('Bootstrap');
-  logger.log(`🚀 Server running on http://localhost:${port}`);
+  logger.log(`🚀 Server running on http://0.0.0.0:${port}`);
 }
 
 void bootstrap();
